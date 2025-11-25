@@ -1,0 +1,7 @@
+{
+  "name": "Insulator Patrol AI",
+  "description": "AI-powered analysis tool for electrical insulators for Patrol Officers.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
